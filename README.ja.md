@@ -32,7 +32,15 @@ claude plugin install layeris-service@layeris
 
 ## 自社サイトで始める
 
-[観測設定](https://layeris.net/ja/mcp/workspace)からFreeアカウントを作成し、自社サイトを登録できます。Codexでは `codex mcp login layeris-service`、Claude Codeでは `/mcp` からLayerisへの接続を許可します。
+[Freeアカウントを作成](https://layeris.net/ja/signup?returnTo=%2Fja%2Fmcp%2Fworkspace)すると、観測設定で自社サイトを登録できます。Codexでは `codex mcp login layeris-service`、Claude Codeでは `/mcp` からLayerisへの接続を許可します。
+
+## 国・言語を指定して回答を比べる
+
+サイトごとに、主な市場と追加で比較する市場（最大5件）を設定できます。各市場は国と言語の組み合わせです。例えば、CodexでもClaude Codeでも次のように頼めます。
+
+1. **市場を設定する** 「登録サイトの主な市場を日本・日本語、比較する市場を米国・英語にして」
+2. **必要な枠を確認する** 「登録済みの料金の質問を両市場でChatGPTとGeminiに聞いたら、最大何枠使う？」この例は2市場 × 2サービスで最大4枠です。見積もり時には枠を消費せず、承認すると取得を開始します。登録した質問文は両市場でそのまま使います。
+3. **保存済みの回答を比べる** 「米国・英語で、同じ料金の質問に対するGeminiの前回と今回の回答、増えた引用先と消えた引用先を見せて」。履歴の比較は取得枠を使いません。同じ条件の回答が1件なら、その件数をお知らせします。
 
 ## チャットで試す
 

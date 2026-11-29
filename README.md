@@ -32,7 +32,15 @@ Explore answers and citations, a suggested page edit, and a follow-up comparison
 
 ## Get started with your own site
 
-Create a Free account and register your site in [Observation settings](https://layeris.net/en/mcp/workspace). Authorize Layeris with `codex mcp login layeris-service` in Codex or `/mcp` in Claude Code.
+[Create a Free account](https://layeris.net/en/signup?returnTo=%2Fen%2Fmcp%2Fworkspace) to open observation settings and register your site. Authorize Layeris with `codex mcp login layeris-service` in Codex or `/mcp` in Claude Code.
+
+## Compare answers by country and language
+
+Choose a primary market and up to five comparison markets for each site. Each market is a country and language pair. Try these requests in either client.
+
+1. **Set markets.** “For my registered site, set Japan with Japanese as the primary market and add the US with English for comparison.”
+2. **Check the allowance first.** “How many slots would it take to ask my saved pricing question in both markets using ChatGPT and Gemini?” Two markets and two services need up to four slots. An estimate uses no slots. Answer retrieval starts after you approve. Both markets receive the question as written.
+3. **Compare saved answers.** “For the US in English, compare the last two Gemini answers to my pricing question. Which citation URLs appeared or disappeared?” Reading history uses no slots. If only one matching answer exists, Layeris reports that count.
 
 ## Try it in a chat
 
