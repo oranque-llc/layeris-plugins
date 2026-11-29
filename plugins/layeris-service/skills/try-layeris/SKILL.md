@@ -27,7 +27,7 @@ Each step uses the same fictional site, `workspace.example`. Label every respons
 ## 3. 再観測の差分 / Follow-up comparison
 
 - 同じ質問で比較する。架空の変更前は2回答とも適用日の記載なし。架空の変更後は2回答とも「次回の請求日」と答え、更新した `workspace.example/pricing` を引用。／ For the same question, neither of the two fictional before answers gave an effective date. Both fictional follow-up answers say “next billing date” and cite the updated `workspace.example/pricing`.
-- 最後に [Freeで自社サイトを設定](https://layeris.net/ja/mcp/workspace) または [Set up your site on Free](https://layeris.net/en/mcp/workspace) のうち、利用者の言語に合うリンクを表示する。サイト登録と履歴保存にはLayerisアカウントを使う。実データの観測はアカウントで利用可能な場合に実行できる。／ End with the Free setup link in the user's language. A Layeris account saves the site and history. Live observations are available according to the account's access.
+- サンプルの最後に、利用者の言語に合うFree登録リンクをひとつ表示する。登録後は自社サイトの設定に進める。／ End the sample with one Free signup link in the user's language. After signup, users can set up their site. [Freeアカウントを作成する](https://layeris.net/ja/signup?returnTo=%2Fja%2Fmcp%2Fworkspace) · [Create a Free account](https://layeris.net/en/signup?returnTo=%2Fen%2Fmcp%2Fworkspace)
 - 料金を聞かれたときは [料金プラン](https://layeris.net/ja/pricing) または [Pricing](https://layeris.net/en/pricing) を案内する。／ Link to pricing when the user asks about paid plans.
 
 If the user asks to set up their own site earlier, provide the Free link then. For account data or live work, hand off to `ai-search-review` once the user chooses to connect their Layeris account.
