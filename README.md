@@ -50,4 +50,12 @@ Choose a primary market and up to five comparison markets for each site. Each ma
 
 The included skill guides the agent through these requests. New observations and diagnoses depend on your account's available features and limits.
 
+## Releases
+
+See the [release notes](https://github.com/oranque-llc/layeris-plugins/releases) for changes and the version shipped for each client.
+
+## License
+
+The plugin source, configuration, and skills are available under the [MIT License](LICENSE). Layeris logos and brand artwork are excluded from MIT and covered by the [brand asset notice](plugins/layeris-service/assets/LICENSE).
+
 [Layeris website](https://layeris.net/en/) · [Privacy policy](https://oranque.jp/en/legal/privacy)
