@@ -50,4 +50,12 @@ claude plugin install layeris-service@layeris
 
 同梱のSkillが、これらの依頼で使うツールを案内します。新規観測と診断の利用可否は、アカウントの機能と利用枠に応じます。
 
+## リリース
+
+変更内容とクライアント別の配布バージョンは、[リリースノート](https://github.com/oranque-llc/layeris-plugins/releases)をご覧ください。
+
+## ライセンス
+
+プラグインのソース、設定、Skillは[MITライセンス](LICENSE)で公開しています。Layerisのロゴなどのブランド素材はMITの適用対象外です。詳細は[ブランド素材の権利表記](plugins/layeris-service/assets/LICENSE)をご覧ください。
+
 [Layeris公式サイト](https://layeris.net/ja/) · [プライバシーポリシー](https://oranque.jp/ja/legal/privacy)
