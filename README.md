@@ -42,6 +42,10 @@ Choose a primary market and up to five comparison markets for each site. Each ma
 2. **Check the allowance first.** “How many slots would it take to ask my saved pricing question in both markets using ChatGPT and Gemini?” Two markets and two services need up to four slots. An estimate uses no slots. Answer retrieval starts after you approve. Both markets receive the question as written.
 3. **Compare saved answers.** “For the US in English, compare the last two Gemini answers to my pricing question. Which citation URLs appeared or disappeared?” Reading history uses no slots. If only one matching answer exists, Layeris reports that count.
 
+## Observe Grok answers
+
+When Grok appears in your account’s available observation engines, try “Estimate the slots to observe my saved pricing question with Grok in Japan and the US.” Review the estimate and approve it to start the observation. Pro includes up to 50 Grok answers per month within its 500-answer allowance, shared across sites and clients.
+
 ## Try it in a chat
 
 - “Use Layeris to show my registered sites and remaining usage.”
