@@ -1,6 +1,6 @@
 # Layeris for Codex and Claude Code
 
-[日本語](README.ja.md)
+[日本語](README.ja.md) · [Français](README.fr.md)
 
 Use Layeris to see how ChatGPT and Gemini describe your business, review the pages they cite, and get evidence-backed recommendations for registered pages when diagnosis is available on your plan.
 

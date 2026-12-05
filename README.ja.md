@@ -1,6 +1,6 @@
 # Codex・Claude Codeで使うLayeris
 
-[English](README.md)
+[English](README.md) · [Français](README.fr.md)
 
 ChatGPT・Geminiが自社をどう紹介し、どのページを引用しているかをLayerisで確認できます。ページ診断が使えるプランでは、登録済みページの改善案を根拠とともに確認できます。
 

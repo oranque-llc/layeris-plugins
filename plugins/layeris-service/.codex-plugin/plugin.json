@@ -1,6 +1,6 @@
 {
   "name": "layeris-service",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "サンプルでAI回答・引用と改善案を体験し、Layerisに接続して自社サイトを観測します。",
   "author": { "name": "Layeris" },
   "skills": "./skills",
