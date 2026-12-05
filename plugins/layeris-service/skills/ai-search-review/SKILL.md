@@ -32,7 +32,7 @@ description: Layerisのサービス用MCPでChatGPT・Geminiと、利用可能�
 
 ## 契約の確認とProの案内
 
-- プランや残数を聞かれたら `get_usage` の `plan` と利用枠を確認する。料金やProについて聞かれた場合、Freeの利用枠に達した場合、または試用が終了した場合は、利用者の言語に合う `planInformationUrls.ja` または `planInformationUrls.en` を案内する。旧形式では `planInformationUrl` が利用者の言語に合えばそれを使い、合わない場合やURLがない場合は `try-layeris` の同じ言語の料金リンクを使う。
+- プランや残数を聞かれたら `get_usage` の `plan` と利用枠を確認する。料金やProについて聞かれた場合、Freeの利用枠に達した場合、または試用が終了した場合は、利用者の言語に合う `planInformationUrls.ja` または `planInformationUrls.en` を案内する。旧形式では `planInformationUrl` が利用者の言語に合えばそれを使い、合わない場合やURLがない場合は `try-layeris` の同じ言語の料金リンクを使う。会話がフランス語のみで、フランス語の料金URLがない場合は、料金ページを英語の既存ページへ引き継ぐと説明し、[Pricing](https://layeris.net/en/pricing) を案内する。
 - Proの申込みではMCPと同じLayerisアカウントでログインし、Webの購入画面へ進むよう案内する。購入受付の状態は購入画面に従う。カード情報の入力はStripe Checkoutで行う。
 - 購入後は `get_usage` を再取得して `plan` が `pro` か、月500回答・50診断・3サイトの枠が表示されるかを確認する。CodexとClaude Codeは、同じLayerisアカウントに接続すると契約・残数を共有する。
 - 決済後もFreeと表示される場合は、Webの購入結果と接続したLayerisアカウントを確認する。反映待ちの場合は後で `get_usage` を再確認する。再購入は案内しない。

@@ -1,13 +1,15 @@
 ---
 name: try-layeris
-description: Use when someone wants to start with Layeris, try it without signing in, or continue its three-step AI search sample. Layerisの初回体験やサンプルの続きに使う。
+description: Use when someone wants to start with Layeris, try it without signing in, or continue its three-step AI search sample, including `/layeris-service:try-layeris en français` and « Lancez le parcours de découverte de Layeris en français. ». Layerisの初回体験やサンプルの続きに使う。
 ---
 
 # Layerisをサンプルで試す / Try the Layeris sample
 
-Start at step 1 and show the result immediately. A request for a specific step can open it directly. If the user says “続ける” or “next,” show the next step in this chat. Reply in the user's language, using the matching copy and links below. If the language is unclear, use Japanese.
+Start at step 1 and show the result immediately. A request for a specific step can open it directly. If the user says 「続ける」 or “next,” show the next step in this chat. Reply in the user's language, using the matching copy and links below. If the language is unclear, use Japanese.
 
-Each step uses the same fictional site, `workspace.example`. Label every response 「架空データのサンプル」 or “Fictional sample.” Use only the evidence below. The sample needs no Layeris login, site URL, question, MCP calls, or web lookups. Show one step at a time and end with the named next action. The sample can be revisited at any time.
+For French, use the script in [fr.md](fr.md). Triggers include `/layeris-service:try-layeris en français`, « Lancez le parcours de découverte de Layeris en français. », and any request to run this sample in French. Treat « continuer », « suite », « suivant », « ensuite », and « étape suivante » as the next-step words, the same way as 「続ける」 and “next.” Keep Japanese and English behavior unchanged. Label French responses « Exemple fictif ». Show exactly one Free signup call to action, at the end of step 3 or earlier only if the user asks to set up their own site, and do not repeat it. French uses only the existing English fallback URLs: [Créer un compte Free (page en anglais)](https://layeris.net/en/signup?returnTo=%2Fen%2Fmcp%2Fworkspace) and, when paid plans are requested, [Tarifs (page en anglais)](https://layeris.net/en/pricing).
+
+Each step uses the same fictional site, `workspace.example`, and the same facts: the question is when a plan change takes effect; both answers cite `workspace.example/pricing`; before, neither answer gives a date; after, both say the next billing date and cite the updated page. Label every Japanese or English response 「架空データのサンプル」 or “Fictional sample.” Use only the evidence in this file, or in `fr.md` for French. The sample needs no Layeris login, site URL, question, MCP calls, or web lookups. Show one step at a time and end with the named next action. The sample can be revisited at any time.
 
 ## 1. 回答と引用 / Answers and citations
 
