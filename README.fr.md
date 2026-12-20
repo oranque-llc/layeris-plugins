@@ -48,13 +48,16 @@ Choisissez un marché principal et jusqu’à cinq marchés de comparaison pour 
 
 Lorsque Grok figure parmi les moteurs d’observation disponibles pour votre compte, essayez : « Estimez les réponses décomptées du quota nécessaires pour observer ma question enregistrée sur les tarifs avec Grok en France et aux États-Unis. » Vérifiez l’estimation, puis approuvez-la pour lancer l’observation. Pro comprend jusqu’à 50 réponses Grok par mois dans son quota de 500 réponses, partagé entre les sites et les clients.
 
-## L’essayer dans une conversation
+## Essayer dans une nouvelle conversation Codex
 
-- « Utilisez Layeris pour afficher mes sites enregistrés et le quota restant. »
-- « Utilisez Layeris pour afficher les réponses enregistrées de ChatGPT et de Gemini, ainsi que les URL citées pour mon site. »
-- « Utilisez Layeris pour diagnostiquer cette page enregistrée et montrer ce qui étaye chaque modification proposée. »
+Une fois la connexion établie, vous pouvez poser vos questions sans nommer le plugin.
 
-Le skill inclus guide l’agent pour ces demandes. Les nouvelles observations et les diagnostics dépendent des fonctions et des limites disponibles sur votre compte.
+- « Comment ChatGPT et Gemini présentent-ils notre entreprise ? Quelles pages de notre site citent-ils ? »
+- « Comparez notre entreprise et nos concurrents dans les mêmes réponses enregistrées. »
+- « Quelles sources citées ont changé depuis la réponse précédente ? »
+- « Proposez des modifications à partir des réponses enregistrées et du texte de notre page de tarifs. »
+
+Codex peut sélectionner une compétence selon la demande. Si nécessaire, indiquez le [nom de la compétence](plugins/layeris-service/skills/) ou utilisez `ai-search-review`. Consulter les réponses enregistrées ne consomme aucun quota. Les nouvelles observations et les diagnostics dépendent des fonctions et des limites de votre compte.
 
 ## Versions
 

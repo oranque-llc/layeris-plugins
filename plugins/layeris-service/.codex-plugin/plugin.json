@@ -1,7 +1,7 @@
 {
   "name": "layeris-service",
-  "version": "0.4.1",
-  "description": "サンプルでAI回答・引用と改善案を体験し、Layerisに接続して自社サイトを観測します。",
+  "version": "0.5.0",
+  "description": "ChatGPT・Geminiなどの回答で自社の言及や引用元を調べ、競合や前回との差を比較し、登録ページの改善案を作ります。",
   "author": { "name": "Layeris" },
   "skills": "./skills",
   "mcpServers": "./.codex-plugin/mcp.json",
@@ -11,14 +11,15 @@
   "interface": {
     "displayName": "Layeris",
     "shortDescription": "AI検索の観測結果とページ診断",
-    "longDescription": "登録なしで回答・引用、改善案、再観測のサンプルを体験できます。自社サイトを設定するときにLayerisに接続します。",
+    "longDescription": "登録なしでサンプルを試せます。接続後は保存済みのAI回答と引用URLから自社の紹介内容や変化を確認し、必要に応じて新規観測や登録ページの診断を行えます。",
     "developerName": "Layeris",
     "category": "Productivity",
     "composerIcon": "./assets/layeris-icon.png",
     "logo": "./assets/layeris-icon.png",
     "defaultPrompt": [
       "Layerisの初回体験をサンプルで始める",
-      "Start the Layeris sample walkthrough"
+      "Start the Layeris sample walkthrough",
+      "ChatGPTの保存済み回答で、自社サイトが引用された質問とURLを教えて"
     ]
   }
 }
