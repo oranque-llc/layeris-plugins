@@ -1,6 +1,6 @@
 {
   "name": "layeris-service",
-  "version": "0.4.1",
-  "description": "サンプルでAI回答・引用と改善案を体験し、Layerisに接続して自社サイトを観測します。",
+  "version": "0.5.0",
+  "description": "ChatGPT・Geminiなどの回答で自社の言及や引用元を調べ、競合や前回との差を比較し、登録ページの改善案を作ります。",
   "author": { "name": "Layeris" }
 }

@@ -46,13 +46,16 @@ Choose a primary market and up to five comparison markets for each site. Each ma
 
 When Grok appears in your account’s available observation engines, try “Estimate the slots to observe my saved pricing question with Grok in Japan and the US.” Review the estimate and approve it to start the observation. Pro includes up to 50 Grok answers per month within its 500-answer allowance, shared across sites and clients.
 
-## Try it in a chat
+## Ask in a new Codex chat
 
-- “Use Layeris to show my registered sites and remaining usage.”
-- “Use Layeris to show the saved ChatGPT and Gemini answers and cited URLs for my site.”
-- “Use Layeris to diagnose this registered page and show the evidence behind each suggested edit.”
+Once connected, you can ask about your site without naming the plugin.
 
-The included skill guides the agent through these requests. New observations and diagnoses depend on your account's available features and limits.
+- “How do ChatGPT and Gemini describe us? Which of our URLs do they cite?”
+- “Compare how the same saved AI answers describe us and our competitors.”
+- “Which citations changed since the previous answer?”
+- “Draft edits from the saved answers and my pricing page text.”
+
+Codex can select a skill from the request. If it misses, name the [specific skill](plugins/layeris-service/skills/) or use `ai-search-review`. Reading saved answers uses no answer slots. New observations and page audits depend on your account’s features and allowance.
 
 ## Releases
 
